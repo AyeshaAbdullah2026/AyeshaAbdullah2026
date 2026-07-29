@@ -1,4 +1,5 @@
-<h1 align="center">Hi 👋, I'm Ayesha Abdullah</h1>
+<h1 align="center">👋 Hi, I'm Ayesha Abdullah</h1>
+
 <h3 align="center">Python Learner | SMIT Student | Future Software Developer</h3>
 
 ---
@@ -7,38 +8,43 @@
 
 - 🎓 Student at SMIT (Saylani Mass IT Training)
 - 🐍 Currently Learning Python
-- 🌱 Improving Programming Skills
-- 💡 Love to solve coding problems
+- 💻 Improving Programming Skills
 - 🚀 Building Python Projects
+- 📚 Learning Git & GitHub
 
 ---
 
-## 🛠 Languages & Tools
+## 🛠️ Languages & Tools
 
 <p>
-<img src="https://skillicons.dev/icons?i=python,git,github,vscode" />
+<img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white"/>
+<img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white"/>
+<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
+<img src="https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white"/>
 </p>
 
 ---
 
 ## 📂 My Projects
 
-- 📁 Python Assignments
-- 🎮 Number Guessing Game
+- 📁 SMIT Python Assignments
+- 🎮 Python Number Guessing Game
 - 📚 Python Practice Programs
 
 ---
 
 ## 📊 GitHub Stats
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=AyeshaAbdullah2026&show_icons=true)
+<p align="center">
+<img src="https://github-readme-stats.vercel.app/api?username=AyeshaAbdullah2026&show_icons=true&theme=tokyonight" />
+</p>
 
 ---
 
 ## 📫 Connect With Me
 
-- GitHub: https://github.com/AyeshaAbdullah2026
+- 🔗 GitHub: https://github.com/AyeshaAbdullah2026
 
 ---
 
-⭐ Thanks for visiting my profile!
+<h3 align="center">⭐ Thanks for visiting my profile! ⭐</h3>
